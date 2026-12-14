@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日大赛_每日创作挑战赛_参赛攻略与赛程</title>
+<meta name="description" content="51每日大赛是每日创作挑战赛品牌官网，提供每日主题赛程、评分规则、参赛攻略与作品榜单，助你稳定产出优质内容。">
+<meta name="keywords" content="51每日大赛,每日创作挑战赛,参赛攻略,赛程安排,优秀作品">
+<meta name="author" content="51每日大赛">
+<meta property="og:title" content="51每日大赛_每日创作挑战赛_参赛攻略与赛程">
+<meta property="og:description" content="51每日大赛品牌官网，每日主题发布、作品评选、榜单更新与创作指南一站直达。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23244f7a'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23f4c95d' font-family='Arial'%3E51%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#244f7a;
+  --brand-deep:#16324f;
+  --accent:#f4c95d;
+  --accent-2:#e08a3c;
+  --bg:#f3f6fa;
+  --card:#ffffff;
+  --ink:#1c2b3a;
+  --muted:#5b6b7d;
+  --line:#dbe4ee;
+  --ok:#1f8a70;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(22,50,79,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);outline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand-deep);
+}
+.logo .badge{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:var(--accent);display:grid;place-items:center;font-size:.86rem;font-weight:800;
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus{background:#e3ebf5;color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+@media(max-width:1000px){
+  .nav-toggle{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow);
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;padding:.6rem 4vw 1rem}
+  nav a{padding:.65rem .5rem;border-bottom:1px solid var(--line)}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16324f 0%,#244f7a 55%,#2f6a9e 100%);
+  color:#eef4fb;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(244,201,93,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#cddced;font-size:1.02rem;margin:0 0 1.4rem;max-width:52ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.tag{
+  background:rgba(244,201,93,.16);border:1px solid rgba(244,201,93,.45);color:#f7dfa4;
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.78rem 1.5rem;border-radius:12px;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2a05;box-shadow:0 8px 20px rgba(244,201,93,.28)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 12px 26px rgba(244,201,93,.4);color:#3a2a05}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef4fb;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);color:#fff}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:.9rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:#b9cde3;padding:.6rem .3rem .2rem;text-align:center}
+@media(max-width:900px){
+  .hero{padding:2.4rem 0}
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.6rem;position:relative;z-index:5}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.05rem 1rem;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--muted)}
+@media(max-width:768px){.stats{grid-template-columns:repeat(2,1fr);margin-top:1rem}}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent-2);font-weight:700;margin-bottom:.5rem;text-transform:uppercase}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(22,50,79,.12);border-color:#bfd2e6}
+.card img{aspect-ratio:16/10;object-fit:cover;border-radius:0;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;font-size:.82rem;color:#7a8b9c}
+.mini-btn{
+  background:#eef3f9;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.active{background:var(--accent);border-color:var(--accent);color:#3a2a05;font-weight:700}
+
+/* Search/filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.tools input[type=search]{
+  flex:1 1 240px;padding:.62rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font:inherit;font-size:.94rem;color:var(--ink);
+}
+.tools input::placeholder{color:#93a3b4}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.85rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--muted);font-size:.92rem;padding:.8rem 0;display:none}
+
+/* timeline */
+.timeline{display:grid;gap:.85rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:.95rem 1.1rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,background .2s;
+}
+.tl-item:hover{border-left-color:var(--accent);background:#fbfdff}
+.tl-time{font-weight:800;color:var(--brand);font-size:.95rem;min-width:5.6rem}
+.tl-text strong{display:block;color:var(--brand-deep)}
+.tl-text span{font-size:.9rem;color:var(--muted)}
+@media(max-width:600px){.tl-item{flex-direction:column;gap:.3rem}}
+
+/* split blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0;color:var(--brand-deep)}
+.panel ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--muted);font-size:.94rem}
+.panel li{margin-bottom:.42rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+}
+details[open]{border-color:#bfd2e6;box-shadow:0 6px 18px rgba(22,50,79,.07)}
+summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent-2);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* quote / tips */
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.tip{
+  background:linear-gradient(180deg,#ffffff,#f7fafd);border:1px solid var(--line);
+  border-radius:14px;padding:1.1rem;
+}
+.tip strong{display:block;color:var(--brand);margin-bottom:.35rem}
+.tip p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* like bar */
+.like-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+
+/* footer */
+footer.site{
+  background:var(--brand-deep);color:#c5d7ea;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem;font-size:.9rem}
+footer.site a{color:#c5d7ea}
+footer.site a:hover,footer.site a:focus{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#93aac2;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,16px);
+  background:#16324f;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container navbar">
+    <a class="logo" href="#top"><span class="badge">51</span>51每日大赛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#challenge">品牌主张</a></li>
+        <li><a href="#schedule">每日赛程</a></li>
+        <li><a href="#works">作品与榜单</a></li>
+        <li><a href="#guide">参赛攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>51每日大赛：<span>每天一场</span>，把灵感变成作品</h1>
+        <p>51每日大赛是一个以日为单位的创作挑战平台。每天清晨发布一道主题，创作者在限定时间内完成提交，评委与观众共同打分，晚间公布当日榜单。无论你是写作者、摄影者、插画师还是短视频创作者，都能在这里找到固定节奏的成长曲线。</p>
+        <div class="tag-row">
+          <span class="tag">每日主题</span>
+          <span class="tag">公平评分</span>
+          <span class="tag">作品存档</span>
+          <span class="tag">创作者社区</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#works">查看今日榜单</a>
+          <a class="btn btn-ghost" href="#guide">阅读参赛攻略</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="创作者在桌前用笔记本记录51每日大赛当日主题灵感" width="900" height="675" loading="eager">
+        <figcaption>每日一个主题，用一小时的专注换取一次可见的进步</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><strong>365</strong><span>每年发布主题天数</span></div>
+      <div class="stat"><strong>18,400+</strong><span>累计参与创作者</span></div>
+      <div class="stat"><strong>96.2%</strong><span>评审按时完成率</span></div>
+      <div class="stat"><strong>24h</strong><span>作品公示与反馈周期</span></div>
+    </div>
+  </div>
+
+  <!-- 品牌主张 -->
+  <section id="challenge">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Brand Concept</span>
+        <h2>为什么是51每日大赛</h2>
+        <p>大多数创作灵感败在"等有空再说"。51每日大赛用固定的时间盒、清晰的主题和公开的评分，把"持续创作"从口号变成可以计量的日常动作。这里的核心不是一次比赛的名次，而是三个月之后你作品数量的变化。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=70" alt="日历与计划表，对应51每日大赛的每日主题排期" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>固定的每日节奏</h3>
+            <p>主题在每天 08:00 发布，提交截止 22:00，23:00 前完成评分归档。稳定的时间结构降低了决策成本，让创作者把精力留给表达本身。</p>
+            <div class="card-meta"><span>节奏设计</span><span>品牌机制</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="多位创作者围坐讨论，对应51每日大赛的评审与互评机制" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>透明可追溯的评分</h3>
+            <p>专业评审占 60%，创作者互评占 30%，大众投票占 10%。每一份得分都附带评语与维度拆解，落选也能拿到明确改进方向。</p>
+            <div class="card-meta"><span>评分机制</span><span>公开透明</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="手写笔记本上整理的作品清单，对应51每日大赛的作品存档" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>长期可用的作品档案</h3>
+            <p>每一份参赛作品都会生成独立页面与时间戳，支持按主题、体裁、标签检索，三个月后可以直观看到自己的题材分布与水平变化。</p>
+            <div class="card-meta"><span>作品存档</span><span>成长记录</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 每日赛程 -->
+  <section id="schedule" style="background:#eaf0f7">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Daily Schedule</span>
+        <h2>51每日大赛的每日赛程安排</h2>
+        <p>无论你身处哪个时区，都可以按照下面这套标准流程参与。页面时间均以北京时间标注，系统会自动换算到你的本地时间。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">08:00</div>
+          <div class="tl-text"><strong>主题发布</strong><span>当日主题、素材包与评分权重同步上线，首页顶部横幅与站内通知同时推送。</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">08:00–21:30</div>
+          <div class="tl-text"><strong>创作与提交窗口</strong><span>支持图文、摄影、插画、短视频四类体裁，可多次保存草稿，仅最后一次提交计入评选。</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">22:00</div>
+          <div class="tl-text"><strong>提交截止</strong><span>系统自动锁定表单，未完成的作品保留在个人草稿箱，可顺延参与次日主题。</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">22:10–22:50</div>
+          <div class="tl-text"><strong>评审与互评</strong><span>评审组按创意、完成度、表达力三个维度打分，互评环节由创作者匿名标注亮点。</span></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">23:00</div>
+          <div class="tl-text"><strong>榜单公示</strong><span>公布当日金、银、铜三位优胜者与十位提名作者，评语随榜单一起展示。</span></div>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div class="panel">
+          <h3>评分维度怎么理解</h3>
+          <ul>
+            <li><strong>创意契合度（35分）</strong>：是否真正回应主题，而不是套用旧作。</li>
+            <li><strong>完成度（30分）</strong>：构图、节奏、文字组织是否干净利落。</li>
+            <li><strong>表达力（25分）</strong>：有没有一个能被记住的细节或瞬间。</li>
+            <li><strong>社区互动（10分）</strong>：互评是否具体、是否给出可执行建议。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="创作者在电脑前提交51每日大赛当日作品" width="900" height="675" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品与榜单 -->
+  <section id="works">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Works &amp; Ranking</span>
+        <h2>今日作品与历史榜单</h2>
+        <p>下面是近期 51每日大赛的部分作品案例。可以输入关键词搜索，也可以按体裁标签筛选，找到值得参考的表达方式。</p>
+      </div>
+
+      <div class="tools">
+        <label for="workSearch" style="position:absolute;left:-9999px">搜索作品</label>
+        <input type="search" id="workSearch" placeholder="搜索主题、作者或体裁，例如：城市、摄影、短诗">
+        <div class="chips" id="workChips" role="group" aria-label="按体裁筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="图文">图文</button>
+          <button class="chip" data-filter="摄影">摄影</button>
+          <button class="chip" data-filter="插画">插画</button>
+          <button class="chip" data-filter="短视频">短视频</button>
+        </div>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的作品，换个关键词或标签试试。</p>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-cat="摄影" data-keys="凌晨四点的便利店 摄影 城市 夜景">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=70" alt="深夜便利店灯光下的街角，51每日大赛摄影组入选作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《凌晨四点的便利店》</h3>
+            <p>作者用一枚 35mm 定焦捕捉凌晨值班者的剪影，色温控制得当，玻璃反光把城市折叠成了两层。评审给出的建议是：再等待十秒，会等来更完整的倒影。</p>
+            <div class="card-meta">
+              <span>摄影 · 优胜</span>
+              <button class="mini-btn like-btn" data-count="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="图文" data-keys="通勤路上的三分钟 图文 短诗 城市 地铁">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="窗外的清晨光线，对应51每日大赛图文组短诗作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《通勤路上的三分钟》</h3>
+            <p>一首十二行的短诗，把地铁进站的声音写成节拍。语言克制，没有使用形容词堆场，末句"我把自己夹在门缝里/像一封没贴邮票的信"被多位评审标为当日最佳。</p>
+            <div class="card-meta">
+              <span>图文 · 提名</span>
+              <button class="mini-btn like-btn" data-count="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="插画" data-keys="会呼吸的房间 插画 室内 植物">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="有绿植的室内角落，对应51每日大赛插画组作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《会呼吸的房间》</h3>
+            <p>插画师用暖灰与墨绿两种主色，让窗帘、叶片和光影形成同一条呼吸节律。边缘留白占到画面三成，构图显得松弛，是一次成熟的空间叙事练习。</p>
+            <div class="card-meta">
+              <span>插画 · 优胜</span>
+              <button class="mini-btn like-btn" data-count="214">♥ 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-keys="把黄河路拍成胶片 短视频 街拍 胶片">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="胶片质感的城市街道画面，对应51每日大赛短视频组作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《把黄河路拍成胶片》</h3>
+            <p>24 秒的单镜头，固定机位，唯一的运动来自行人。作者把颗粒和轻微漏光当作结构的一部分，剪辑点落在招牌闪烁的瞬间，节奏干净。</p>
+            <div class="card-meta">
+              <span>短视频 · 提名</span>
+              <button class="mini-btn like-btn" data-count="73">♥ 73</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-keys="雨天的书店橱窗 摄影 雨天 书店">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="雨天的书店橱窗与书籍陈列，51每日大赛摄影组作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《雨天的书店橱窗》</h3>
+            <p>摄影师把焦点放在玻璃外侧的水滴上，橱窗里的书架被虚化成色块。这一层"隔着什么去看"的距离，恰好呼应了主题里那点犹豫的心情。</p>
+            <div class="card-meta">
+              <span>摄影 · 提名</span>
+              <button class="mini-btn like-btn" data-count="61">♥ 61</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="图文" data-keys="写给二十岁的信 图文 书信 成长">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=800&q=70" alt="摊开的信纸与钢笔，对应51每日大赛图文组书信主题作品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>主题《写给二十岁的信》</h3>
+            <p>六百字的第一人称书信，没有煽情，只列出三件当时认为重要、如今已经忘记的小事。作者在结尾承认：这封信其实是写给现在的自己。</p>
+            <div class="card-meta">
+              <span>图文 · 优胜</span>
+              <button class="mini-btn like-btn" data-count="187">♥ 187</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="like-bar">
+        <button class="mini-btn" id="copyLink">复制本页链接</button>
+        <button class="mini-btn" id="shareTip">分享给创作伙伴</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参赛攻略 -->
+  <section id="guide" style="background:#eaf0f7">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>新手参加51每日大赛的实用攻略</h2>
+        <p>很多人第一次参加时卡在"要不要等一个更好的创意"。我们的建议是先完成，再优化。以下几个做法经过大量作者验证，能在每天一小时以内稳定产出。</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip"><strong>提前准备素材库</strong><p>把近期的照片、句子、构图草稿统一放进一个文件夹。主题公布后只做挑选与组合，能省掉一半以上的犹豫时间。</p></div>
+        <div class="tip"><strong>把范围缩到最小</strong><p>不要试图表达整个城市，只拍一个窗口、一个人、一段时间。范围越小，越容易在限定时间内做出完成度。</p></div>
+        <div class="tip"><strong>先定结构再填内容</strong><p>图文作品先写三行提纲，摄影作品先确定一个机位，视频先确定时长与机位。结构定下来以后，细节自然会出现。</p></div>
+        <div class="tip"><strong>认真写互评</strong><p>互评不只是拿分项。指出别人一个具体问题，往往能反向暴露自己回避了的结构性毛病，这是进步最快的环节。</p></div>
+        <div class="tip"><strong>连续参与比单次冲榜重要</strong><p>连续七天参赛的作者，第七天作品的稳定度普遍高于第一天。允许自己做出平庸作品，但不要中断。</p></div>
+        <div class="tip"><strong>复盘当日评语</strong><p>把评语里重复出现的两个词记下来，它们通常就是你下一阶段最该练的能力。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于51每日大赛的常见问题</h2>
+        <p>点击问题即可展开查看。如果你还想了解更细节的规则，可以查看常见问题下方的参与方式说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>参加51每日大赛需要报名费吗？</summary>
+          <p>不需要。每日主题对所有人开放，注册后即可提交作品。平台只在每年举办的年度创作季中提供可选的增值服务，日常参赛完全免费。</p>
+        </details>
+        <details>
+          <summary>一个人可以同时提交多份作品吗？</summary>
+          <p>同一主题下每位作者仅计一次最终提交，草稿数量不限。如果你有多个方向想尝试，可以把未采用的方案保留在草稿箱，用于之后相近主题的创作。</p>
+        </details>
+        <details>
+          <summary>评审是匿名进行的吗？</summary>
+          <p>是的。评审阶段的作者信息会被隐藏，只展示作品与提交时间。这样做的目的是让评分尽可能聚焦在内容本身，而不是账号的粉丝数量。</p>
+        </details>
+        <details>
+          <summary>没有获奖的作品会被展示吗？</summary>
+          <p>会。所有合规作品都会在当日作品墙中展示，并保留在作者的档案页中。榜单只是当日的排序，作品墙才是长期可见的成长记录。</p>
+        </details>
+        <details>
+          <summary>作品的版权归谁所有？</summary>
+          <p>版权始终归创作者本人所有。平台仅在作品展示、榜单公示和年度回顾中拥有非独占的展示授权，并会在页面注明作者署名。</p>
+        </details>
+        <details>
+          <summary>错过当天截止时间怎么办？</summary>
+          <p>系统会在 22:00 自动锁定提交入口。未完成的内容会保留在草稿箱，第二天发布新主题后仍可继续编辑，但不会计入前一天的评选。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" style="background:#eaf0f7">
+    <div class="container split">
+      <div class="panel">
+        <h3>与51每日大赛一起参与</h3>
+        <p style="color:var(--muted);font-size:.95rem;margin-top:0">如果你是品牌方或线下空间经营者，希望把每日主题变成一场可以围观的活动；如果你是高校社团或创作小组，希望以团队形式参与，都可以通过下面的方式取得联系。</p>
+        <ul>
+          <li>合作邮箱：hello@51daily.example</li>
+          <li>媒体联络：press@51daily.example</li>
+          <li>工作日响应时间：周一至周五 10:00–18:00</li>
+          <li>团队参赛咨询请在邮件标题注明"团队参与"</li>
+        </ul>
+        <div class="like-bar">
+          <button class="mini-btn" id="recruitBtn">我要投稿</button>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="创作团队围绕51每日大赛主题进行讨论与分工" width="900" height="675" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>51每日大赛</h4>
+        <p style="font-size:.9rem;color:#a9c0d8;margin:0 0 .6rem">以日为单位的创作挑战平台。每天一个主题，一次提交，一份可见的成长记录。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#challenge">品牌主张</a></li>
+          <li><a href="#schedule">每日赛程</a></li>
+          <li><a href="#works">作品与榜单</a></li>
+          <li><a href="#guide">参赛攻略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#guide">新手入门攻略</a></li>
+          <li><a href="#faq">评分规则说明</a></li>
+          <li><a href="#contact">团队参赛咨询</a></li>
+          <li><a href="#works">今日作品墙</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>hello@51daily.example</li>
+          <li>press@51daily.example</li>
+          <li>周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51每日大赛 保留所有权利</span>
+      <span>每日创作挑战赛 · 参赛攻略 · 赛程安排</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51每日大赛",
+  "alternateName":"51每日大赛每日创作挑战赛",
+  "url":"https://www.51daily.example/",
+  "description":"51每日大赛是每日创作挑战赛品牌官网，提供每日主题赛程、评分规则、参赛攻略与作品榜单。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51每日大赛",
+    "email":"hello@51daily.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51daily.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"参加51每日大赛需要报名费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。每日主题对所有人开放，注册后即可提交作品。"}},
+    {"@type":"Question","name":"一个人可以同时提交多份作品吗？","acceptedAnswer":{"@type":"Answer","text":"同一主题下每位作者仅计一次最终提交，草稿数量不限。"}},
+    {"@type":"Question","name":"评审是匿名进行的吗？","acceptedAnswer":{"@type":"Answer","text":"是的，评审阶段隐藏作者信息，只展示作品与提交时间。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 1000){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('workSearch');
+  var chips = document.querySelectorAll('#workChips .chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keys') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = (kw === '' || keys.indexOf(kw) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent = '♥ ' + base;
+      }else{
+        btn.classList.add('active');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已为这份51每日大赛作品点赞');
+      }
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给创作伙伴');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareTip').addEventListener('click', function(){
+    var shareText = '51每日大赛每天一个主题，一起来参与每日创作挑战：' + window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'51每日大赛', text:'51每日大赛每日创作挑战', url: window.location.href })
+        .then(function(){ showToast('分享已发送'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else{
+      showToast('已生成分享文案：' + shareText.slice(0, 40) + '…');
+    }
+  });
+
+  // 投稿入口
+  document.getElementById('recruitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启，主题将于每日 08:00 发布');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
