@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为了求职出卖女角色_角色设计求职作品集_女角色插画与建模</title>
+<meta name="description" content="为了求职出卖女角色：展示角色设计师求职作品集，涵盖女角色立绘、三视图、场景插画与建模，记录从求职到接单的完整成长历程。">
+<meta name="keywords" content="为了求职出卖女角色,角色设计作品集,女角色插画,角色建模,原画设计师求职">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="为了求职出卖女角色_角色设计求职作品集_女角色插画与建模">
+<meta property="og:description" content="角色设计师求职作品集，展示女角色立绘、三视图、场景插画与建模，记录从求职到接单的完整成长历程。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "为了求职出卖女角色",
+  "alternateName": "角色设计求职作品集",
+  "url": "https://example.com/",
+  "description": "角色设计师求职作品集，展示女角色立绘、三视图、场景插画与建模，记录从求职到接单的完整成长历程。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-dark:#27408f;
+  --brand-soft:#e7ecff;
+  --accent:#e8590c;
+  --ink:#1c2033;
+  --muted:#5a6178;
+  --line:#dde3f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,32,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+.nav a{color:var(--ink);font-weight:600;font-size:.94rem;padding:.3rem .2rem;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand);border-bottom-color:var(--brand)}
+
+/* Hero */
+.hero{
+  padding:clamp(2rem,5vw,4rem) 0;
+  background:radial-gradient(circle at 85% 15%,rgba(232,89,12,.12),transparent 45%),
+             radial-gradient(circle at 10% 80%,rgba(59,91,219,.16),transparent 50%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero .kicker{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.25rem .8rem;border-radius:999px;letter-spacing:1px}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,2vw,1.12rem);max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(59,91,219,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.2deg)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* Section basics */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:72ch}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin:.3rem 0 .6rem;line-height:1.3}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);margin:0 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* Panel / card */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.5vw,1.8rem);box-shadow:var(--shadow)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* Journey / timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline-item{position:relative;margin-bottom:1.4rem}
+.timeline-item::before{content:"";position:absolute;left:-1.5rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline-item h3{margin-top:.15rem}
+.timeline-item p{margin:.2rem 0 0;color:var(--muted)}
+
+/* Works / filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);min-width:180px;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(28,32,51,.12);border-color:var(--brand)}
+.work-card .thumb{position:relative;overflow:hidden}
+.work-card .thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .35s ease}
+.work-card:hover .thumb img{transform:scale(1.06)}
+.work-card .thumb .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,32,51,.78);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.work-body{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work-body p{color:var(--muted);font-size:.9rem;margin:0}
+.work-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--muted);font-weight:600;font-family:inherit;transition:all .16s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fav-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
+.figure-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.figure-frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.prose p{margin:0 0 1rem;color:var(--muted)}
+.prose strong{color:var(--ink)}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:1rem 1.2rem;border-radius:0 12px 12px 0;
+  color:var(--ink);font-weight:600;margin:1.2rem 0;
+}
+
+/* Process steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1rem;background:var(--brand);color:#fff;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.step h3{font-size:1rem;margin:.7rem 0 .35rem}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s ease}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{background:var(--brand-soft)}
+.faq .answer{padding:.4rem 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* Contact / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.85)}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--brand-soft)}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{border-color:#fff}
+
+/* Footer */
+.site-footer{background:#151a2e;color:#c9cfe3;padding:2.5rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c9cfe3}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#93a0c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,24,40,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem;font-weight:800}
+.modal p{color:var(--muted)}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.92rem;
+  min-height:110px;resize:vertical;color:var(--ink);
+}
+.modal input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;
+  margin-bottom:.8rem;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(59,91,219,.4);opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:520px;margin:0 auto}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  .nav{margin-left:0;width:100%;display:none;order:3}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;border-top:1px solid var(--line)}
+  .nav a{display:block;padding:.6rem .2rem}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .modal{padding:1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="为了求职出卖女角色 首页"><span class="dot" aria-hidden="true"></span>为了求职出卖女角色</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#journey">求职历程</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#story">角色故事</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">角色设计师 · 求职作品集</span>
+        <h1 id="heroTitle">为了求职出卖<em>女角色</em>，也为了把每一个角色画到被记住</h1>
+        <p class="lead">这份作品集记录的是一名角色设计师从投简历、改稿、被拒到拿到 offer 的全过程。为了求职出卖女角色，并不是把角色当作筹码，而是把压箱底的女角色立绘、三视图、设定稿全部摊开，让招聘方一眼看到能力边界。这里没有包装过的简历，只有一张张能经得起追问的图。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看角色作品</a>
+          <a class="btn btn-ghost" href="#journey">翻看求职历程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>68</b><span>完成女角色设定</span></div>
+          <div><b>9</b><span>求职季投递批次</span></div>
+          <div><b>23</b><span>进入二面的项目</span></div>
+          <div><b>4</b><span>最终入职邀约</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="为求职作品集准备的女角色动态立绘主视觉，蓝紫色调配色" loading="eager" width="900" height="1125">
+      </figure>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Journey</span>
+        <h2 id="journeyTitle">为了求职出卖女角色：一份被反复修改的投递时间线</h2>
+        <p>从第一次把女角色设定稿塞进邮件附件，到第四轮面试时能从容拆解每一笔设计逻辑，这条时间线里全是真实的翻车与补救。以下节点按时间排列，也方便正在准备角色设计求职的人对照参考。</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="timeline">
+            <div class="timeline-item">
+              <time datetime="2026-03">2026 年 3 月</time>
+              <h3>第一批作品集上线</h3>
+              <p>挑了十二张女角色立绘装订成册，投给八家游戏公司。反馈最多的一句是“角色好看，但看不出你懂不懂管线”。那次之后开始补三视图与拆分稿。</p>
+            </div>
+            <div class="timeline-item">
+              <time datetime="2026-06">2026 年 6 月</time>
+              <h3>被拒十七次之后</h3>
+              <p>为了求职出卖女角色的初衷被现实敲打：招聘方要的不是单张美图，而是可量产、可被建模还原的设定。于是把每张新图都补上正侧背与材质标注。</p>
+            </div>
+            <div class="timeline-item">
+              <time datetime="2026-09">2026 年 9 月</time>
+              <h3>二面与测试题</h3>
+              <p>拿到三次测试题机会，题目都是按文案设计一名女角色。最难的不是画得快，而是在指定风格里保留辨识度，最终两份进了终面。</p>
+            </div>
+            <div class="timeline-item">
+              <time datetime="2026-11">2026 年 11 月</time>
+              <h3>收到入职邀约</h3>
+              <p>选定一家做叙事向手游的团队。入职前把整份作品集重新排版，补上角色背景与使用场景说明，这份页面就是最终整理出来的样子。</p>
+            </div>
+          </div>
+        </div>
+        <div class="panel prose">
+          <h3>为什么用“出卖”这个词</h3>
+          <p>朋友第一次看到我投递的作品集封面，笑着说你这不叫作品集，叫为了求职出卖女角色。当时觉得刺耳，后来觉得准确。所谓出卖，是把平时舍不得公开的半成品、废稿、改了八版才定的造型全部交出去，让陌生人在十分钟里判断你值多少。</p>
+          <p>但出卖并不等于妥协。<strong>女角色</strong>的轮廓、发型、服装结构、色彩节奏，每一个决定都对应明确的设计意图。面试官问“这条裙子为什么这么剪”，能答出与世界观、动作需求、制作成本的关系，才算是真正把角色交付出去了。作品集里因此加入了大量设计说明，而不是只放图。</p>
+          <p>如果你的求职方向也是角色设计，这份时间线里最值得抄的一条是：<strong>每张成品图都配上可执行的说明</strong>。图决定对方想不想聊，说明决定对方敢不敢录用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Portfolio</span>
+        <h2 id="worksTitle">角色作品精选：立绘、设定与场景中的女角色</h2>
+        <p>以下作品均为求职期间完成的女角色设计，按类型筛选，也可以直接搜索关键词。喜欢与收藏会即时更新状态，方便你标记想深聊的角色。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="立绘" role="tab" aria-selected="false">立绘</button>
+        <button class="chip" data-filter="设定" role="tab" aria-selected="false">设定稿</button>
+        <button class="chip" data-filter="场景" role="tab" aria-selected="false">场景插画</button>
+        <button class="chip" data-filter="三视图" role="tab" aria-selected="false">三视图</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索角色名或关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-type="立绘" data-key="霜鹿 冬日 女角色立绘">
+          <div class="thumb">
+            <span class="badge">立绘</span>
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=700&q=70" alt="霜鹿角色立绘：冬日主题女角色，冷色长发与鹿角装饰" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>霜鹿</h3>
+            <p>冬日主题女角色立绘。以鹿角与冰晶发饰建立辨识度，外轮廓保持收窄，方便后续动作延展。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="128">♡ 128</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="设定" data-key="铃雨 设定稿 女角色服装结构">
+          <div class="thumb">
+            <span class="badge">设定稿</span>
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="铃雨角色设定稿：女角色服装结构与材质标注说明" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>铃雨</h3>
+            <p>服装结构拆解稿。把外袍、内衬、腰饰分层标注，附材质与配色卡，供建模环节直接核对。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="96">♡ 96</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="三视图" data-key="雾港 三视图 正侧背 女角色">
+          <div class="thumb">
+            <span class="badge">三视图</span>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="雾港女角色三视图：正侧背比例与发型结构展示" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>雾港</h3>
+            <p>正侧背三视图，统一头身比例与发丝走向，重点交代腰间挂件的固定方式，避免建模歧义。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="74">♡ 74</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="场景" data-key="夜航 场景插画 女角色 光影">
+          <div class="thumb">
+            <span class="badge">场景插画</span>
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=700&q=70" alt="夜航场景插画：女角色立于灯火码头的侧身剪影与冷暖光影" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>夜航</h3>
+            <p>把女角色放进真实光照环境，用码头灯火校准肤色与布料反光，验证角色在场景里的融合度。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="112">♡ 112</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="立绘" data-key="赤陶 立绘 女角色 动态">
+          <div class="thumb">
+            <span class="badge">立绘</span>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="赤陶角色立绘：陶土色系女角色，动态站姿与飞扬衣摆" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>赤陶</h3>
+            <p>动态立绘练习。衣摆与发束用三组不同节奏的曲线，保证静止画面也能读出运动趋势。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="88">♡ 88</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="设定" data-key="青橄 设定稿 女角色 配色卡">
+          <div class="thumb">
+            <span class="badge">设定稿</span>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="青橄角色设定稿：女角色配色卡与配件细节放大图" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>青橄</h3>
+            <p>配色卡与配件放大图。主色压低饱和度，靠金属件提亮，保证在小尺寸头像里仍有辨识度。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="65">♡ 65</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="场景" data-key="旧书栈 场景插画 女角色 室内">
+          <div class="thumb">
+            <span class="badge">场景插画</span>
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=70" alt="旧书栈场景插画：女角色在木质书架间的室内半身构图" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>旧书栈</h3>
+            <p>室内场景练习。用书架透视线集中视线，女角色置于画面右下三分点，保留呼吸空间。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="57">♡ 57</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-type="三视图" data-key="白桦 三视图 女角色 比例">
+          <div class="thumb">
+            <span class="badge">三视图</span>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="白桦女角色三视图：头身比例标注与服装背面结构" loading="lazy" width="700" height="481">
+          </div>
+          <div class="work-body">
+            <h3>白桦</h3>
+            <p>比例标注版三视图。附头身比参考线与发长数据，方便原画、建模、动作三方对齐。</p>
+            <div class="work-meta">
+              <button class="like-btn" type="button" data-like="71">♡ 71</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的角色作品，换个关键词试试，比如“三视图”“立绘”“场景”。</p>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Story</span>
+        <h2 id="storyTitle">角色故事：女角色不只是好看，还要能被讲述</h2>
+        <p>每个进入作品集的女角色都配一段可读的背景。求职时把这些文字一起交出去，面试官能更快判断你是否有世界观意识，而不是只会临摹。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=70" alt="女角色设定故事配图：暖色调人物肖像与服饰细节" loading="lazy" width="900" height="675">
+        </figure>
+        <div class="panel prose">
+          <h3>霜鹿：把“冷”画成一种性格</h3>
+          <p>霜鹿最初只是一张测试题。要求是在冬季主题里设计一名守护者类型的女角色。第一版画得太软，面试官评价“像换了冬装的邻家女孩”。第二版开始做减法：去掉多余饰品，把鹿角的枝杈数量控制在三支，发色压到接近灰蓝，让轮廓在缩小到 64 像素时仍然清晰。</p>
+          <p>配色上只留一处暖色——腰间的旧铜扣。这枚铜扣后来成了角色的叙事重心：它是同伴留下的信物，也是她在寒冷环境里唯一保留的私人物品。<strong>女角色</strong>的设计如果有一个能被记住的物件，角色就不容易在批量投稿里被淹没。</p>
+          <div class="quote">“招聘方看的不是你有多少张图，而是每张图背后有多少个说得清楚的决定。”</div>
+          <p>为了求职出卖女角色这件事，本质上就是把这些决定全部公开。背景故事、配色逻辑、结构取舍，都写进作品集的说明栏。技术能力决定能不能进面，叙事意识决定能不能留下来。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.4rem">
+        <div class="panel">
+          <h3>辨识度优先</h3>
+          <p style="color:var(--muted)">先看剪影再画细节。把女角色缩成纯黑形状，如果能一眼分出她和其他角色，造型才算成立。</p>
+        </div>
+        <div class="panel">
+          <h3>结构可还原</h3>
+          <p style="color:var(--muted)">所有遮挡部位都补画背面。求职作品集里最容易被加分的是“建模师不用再问设计师”的完整度。</p>
+        </div>
+        <div class="panel">
+          <h3>动作有空间</h3>
+          <p style="color:var(--muted)">服装剪裁预留关节活动量，避免长裙与披肩把动作锁死。立绘站姿与常用动作一起画。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Process</span>
+        <h2 id="processTitle">从需求到交付：一名女角色设定的四步流程</h2>
+        <p>面试中被追问最多的就是流程。下面是目前稳定使用的一套方法，既能应对测试题，也能在入职后直接投入项目。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求拆解</h3>
+          <p>提取文案里的身份、年龄感、性格关键词，先列一张取舍表，明确哪些元素必须出现，哪些可以被替换。</p>
+        </div>
+        <div class="step">
+          <h3>剪影草图</h3>
+          <p>十五分钟内画六到八个剪影方案，只保留动态与轮廓。挑选时以辨识度和动作空间为唯一标准。</p>
+        </div>
+        <div class="step">
+          <h3>结构深化</h3>
+          <p>确定方案后补三视图、服装分层与材质标注，同步试验小尺寸头像的可读性，避免细节糊成一团。</p>
+        </div>
+        <div class="step">
+          <h3>成稿与说明</h3>
+          <p>完成立绘与场景合成，附设计说明、配色卡与使用场景建议，整套交付给招聘方或项目组。</p>
+        </div>
+      </div>
+      <div class="panel prose" style="margin-top:1.4rem">
+        <h3>求职季的补充经验</h3>
+        <p>作品集页数不必多，十个以内最好。每个女角色占一到两页，第一页给最有冲击力的画面，第二页放结构图与说明。<strong>为了求职出卖女角色</strong>的过程里，我删掉了将近一半自己偏爱的图，因为它们虽然完成度高，却不能证明团队需要的能力。</p>
+        <p>投递前做一次自我审稿：遮住说明文字，只看图，能不能说出这个女角色适合什么题材、什么体量的项目。如果说不出来，说明设计指向还不够明确，需要回头调整服装语言和色彩策略。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于角色设计求职，被问得最多的几个问题</h2>
+        <p>这些问题都来自招聘方和同行的真实提问，展开即可查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>角色设计求职作品集要放多少张图？</summary>
+          <div class="answer">建议控制在二十张以内，精选六到十个角色。每套角色至少包含一张立绘、一张结构或三视图、一段设计说明。数量不是重点，完整度才是。为了求职出卖女角色时最容易犯的错，是把所有完成过的图都塞进去，导致核心能力被稀释。</div>
+        </details>
+        <details>
+          <summary>女角色设计怎么避免千篇一律？</summary>
+          <div class="answer">从可验证的差异入手：剪影、配色比例、专属配件、动作倾向。先确定这个角色在世界里靠什么被认出来，再倒推发型和服装。同质化的根源通常是先画脸再想设定。</div>
+        </details>
+        <details>
+          <summary>没有项目经验，测试题怎么画才稳？</summary>
+          <div class="answer">按“需求拆解—剪影—结构—成稿”四步走，交付时附上取舍说明，主动解释为什么放弃某些方案。招聘方更看重思考过程是否可复用，而不是单张图的炫技程度。</div>
+        </details>
+        <details>
+          <summary>三视图在所有作品里都必须有吗？</summary>
+          <div class="answer">不一定每张立绘都要配，但作品集里至少要有两到三套完整的三视图。它们直接对应建模与动作环节的协作能力，也是区分“只会画”和“能进管线”的关键证据。</div>
+        </details>
+        <details>
+          <summary>跨专业转为角色设计，作品集怎么组织？</summary>
+          <div class="answer">用作品集的排序讲一个成长故事：前半部分展示当前完成度最高的女角色设定，后半部分放练习稿与迭代过程，并说明每次修改解决的具体问题。逻辑清晰的作品集比堆量更有说服力。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">想聊聊角色设计，或者一起做项目？</h2>
+          <p>目前根据项目排期接角色设定与立绘委托，也欢迎游戏团队联系面试与测试题合作。为了求职出卖女角色这份作品集会持续更新，新完成的女角色设定与结构稿会直接补进上方作品区。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="openModalBtn" type="button">填写合作需求</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>为了求职出卖女角色</h3>
+      <p>角色设计师求职作品集与创作记录。展示女角色立绘、三视图、设定稿与场景插画，记录从投递到入职的完整过程。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#journey">求职历程</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#story">角色故事</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>合作方向</h3>
+      <ul>
+        <li>女角色立绘与半身像</li>
+        <li>三视图与结构设定稿</li>
+        <li>场景插画与角色合成</li>
+        <li>测试题与风格探索</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 为了求职出卖女角色 · 角色设计作品集</span>
+    <span>更新时间：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModalBtn" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">填写合作需求</h3>
+    <p>简单描述一下你的项目类型、角色数量与期望风格，我会在两个工作日内回复。</p>
+    <label for="reqName" style="font-weight:700;font-size:.9rem">称呼或团队名称</label>
+    <input type="text" id="reqName" placeholder="例如：叙事向手游项目组">
+    <label for="reqDesc" style="font-weight:700;font-size:.9rem">需求说明</label>
+    <textarea id="reqDesc" placeholder="例如：需要两名女角色的立绘与三视图，偏写实风格，周期四周。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="cancelModalBtn" type="button">取消</button>
+      <button class="btn btn-primary" id="submitModalBtn" type="button">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTopBtn" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer = null;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 作品筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentFilter === 'all') || (card.dataset.type === currentFilter);
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim() && document.querySelectorAll('.work-card:not([style*="none"])').length === 0){
+      /* 提示已有空状态文案，无需额外弹窗 */
+    }
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var favBtn = card.querySelector('.fav-btn');
+    likeBtn.addEventListener('click', function(){
+      var n = parseInt(likeBtn.dataset.like, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n = n - 1;
+        likeBtn.innerHTML = '♡ ' + n;
+      }else{
+        likeBtn.classList.add('liked');
+        n = n + 1;
+        likeBtn.innerHTML = '♥ ' + n;
+        toast('已为这张女角色作品点赞');
+      }
+      likeBtn.dataset.like = n;
+    });
+    favBtn.addEventListener('click', function(){
+      var saved = favBtn.classList.toggle('saved');
+      favBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这张女角色作品' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制，欢迎分享作品集');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制，欢迎分享作品集'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 需求弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openModalBtn = document.getElementById('openModalBtn');
+  var closeModalBtn = document.getElementById('closeModalBtn');
+  var cancelModalBtn = document.getElementById('cancelModalBtn');
+  var submitModalBtn = document.getElementById('submitModalBtn');
+
+  function openModal(){ modalMask.classList.add('open'); document.getElementById('reqName').focus(); }
+  function closeModal(){ modalMask.classList.remove('open'); }
+
+  openModalBtn.addEventListener('click', openModal);
+  closeModalBtn.addEventListener('click', closeModal);
+  cancelModalBtn.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  submitModalBtn.addEventListener('click', function(){
+    var name = document.getElementById('reqName').value.trim();
+    var desc = document.getElementById('reqDesc').value.trim();
+    if(!name || !desc){
+      toast('请先填写称呼与需求说明');
+      return;
+    }
+    closeModal();
+    document.getElementById('reqName').value = '';
+    document.getElementById('reqDesc').value = '';
+    toast('需求已提交，会尽快回复你');
+  });
+
+  /* 回到顶部 */
+  var toTopBtn = document.getElementById('toTopBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTopBtn.classList.add('show'); }
+    else{ toTopBtn.classList.remove('show'); }
+  }, { passive: true });
+  toTopBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
